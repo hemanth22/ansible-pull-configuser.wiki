@@ -42,3 +42,9 @@ ansible-galaxy init roles/my_role
 ```shell
 ansible-pull -U https://github.com/your-repo/ansible-pull-project.git -C site.yml
 ```
+
+## How to pull this project
+
+```shell
+ansible-pull -U https://github.com/hemanth22/ansible-pull-configuser.git
+```
