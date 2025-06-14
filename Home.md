@@ -25,14 +25,20 @@ ansible-pull-project/
 ```
 
 ## Command to create role
-```
+```shell
 ansible-galaxy init roles/my_role
 ```
 
 ## Site map sample yaml
 
-```
+```yaml
 - hosts: localhost
   roles:
     - my_role
+```
+
+## Ansible pull command with github
+
+```shell
+ansible-pull -U https://github.com/your-repo/ansible-pull-project.git -C site.yml
 ```
